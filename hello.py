@@ -1,2 +1,2 @@
 print("Hello Python!")
-print("Startuję z nauką :)")
+print("Startuję z nauką :)") # komputer 2
